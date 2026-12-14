@@ -9,3 +9,6 @@ document.querySelectorAll('#togglePassword').forEach(checkbox => {
     });
     });
 });
+function requestTestDrive(carName) {
+    alert(`Kerkesa per test-drive per ${carName} u regjistrua!`);
+}
