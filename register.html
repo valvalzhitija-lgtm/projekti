@@ -20,5 +20,49 @@
             <li><a href="register.html">Register</a></li>
         </ul>
     </nav>
+    <main>
+    <section>
+      <h2>Regjistrohu</h2>
+      <form id="registerForm">
+        <label for="name">Emri:</label>
+        <input type="text" id="name" name="name" required />
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="password">Fjalekalimi:</label>
+        <input type="password" id="password" name="password" required />
+
+        <label for="confirmPassword">Konfirmo Fjalekalimin:</label>
+        <input type="password" id="confirmPassword" name="confirmPassword" required />
+
+        <div class="show-password">
+          <input type="checkbox" id="togglePassword" />
+          <label for="togglePassword">Shfaq fjalekalimin</label>
+        </div>
+     <label for="carPreference">Preferenca Veturash:</label>
+        <select id="carPreference" name="carPreference" required>
+          <option value="">-- Zgjidh --</option>
+          <option value="BMW">BMW</option>
+          <option value="Audi">Audi</option>
+          <option value="Mercedes">Mercedes</option>
+        </select>
+
+        <fieldset>
+          <legend>Kontakto me:</legend>
+          <label><input type="radio" name="contactMethod" value="email" required /> Email</label>
+          <label><input type="radio" name="contactMethod" value="phone" /> Telefon</label>
+        </fieldset>
+
+        <label><input type="checkbox" name="terms" required /> Pranoj kushtet e perdorimit</label>
+
+        <button type="submit">Regjistrohu</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p> 2026 Autosallon. Te gjitha te drejtat e rezervuara.</p>
+  </footer>
+  <script src="script.js"></script>
 </body>
 </html>
