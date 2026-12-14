@@ -43,3 +43,20 @@ main{
     padding: 1rem;
     border-radius: 8px;
 }
+/*Flexbox per vetura ne shitje*/
+.cars-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+}
+.car-card {
+    Background-color: #e9f0ff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    width: 280px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem;
+}
